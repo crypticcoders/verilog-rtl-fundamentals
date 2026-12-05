@@ -1,1 +1,19 @@
-# verilog-rtl-fundamentals
+# Verilog RTL Fundamentals
+
+I am building this repository to learn Verilog HDL and digital design from scratch by coding, simulating, and verifying one RTL block at a time.
+
+Daily RTL design and functional verification practice using **Verilog HDL**, **Intel Quartus Prime**, and **ModelSim-Altera**.
+
+## Tools Used
+- **Synthesis & RTL Viewer:** Intel Quartus Prime
+- **Simulation & Waveforms:** ModelSim-Altera (NativeLink)
+
+## Progress Log
+
+| Day | Folder | Module | Description | Status |
+| :--- | :--- | :--- | :--- | :--- |
+| Day 1 | `01_combinational/day1_logic_gates` | `logic_gates.v` | Basic logic gates (AND, OR, NOT, NAND, NOR, XOR, XNOR) with testbench & waveform | Completed |
+| Day 1 | `01_combinational/day1_full_adder` | `full_adder.v` | 1-bit Full Adder with exhaustive 8-case testbench & waveform | Completed |
+
+## Repository Structure
+- `01_combinational/` — Basic combinational circuits, testbenches (`tb_*.v`), and simulation waveforms.
