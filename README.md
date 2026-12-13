@@ -18,6 +18,8 @@ Daily RTL design and functional verification practice using **Verilog HDL**, **I
 | Day 2 | `01_combinational/ripple_carry4` | `ripple_carry.v` | 4-bit Ripple Carry Adder built structurally using four 1-bit Full Adders (512-case testbench & waveform) | Completed |
 | Day 3 | `01_combinational/mux_16to1` | `mux.v` | 16-to-1 Multiplexer using behavioral dynamic indexing (`d[sel]`) with walking-1 testbench & waveform | Completed |
 | Day 3 | `01_combinational/demux_1to16` | `demux.v` | 1-to-16 Demultiplexer using behavioral indexing (`y[sel] = din`) with exhaustive 32-case testbench & waveform | Completed |
+| Day 4 | `01_combinational/decoder_3to8` | `decoder.v` | 3-to-8 Line Decoder with active-high enable (`en`) and exhaustive 16-case testbench & waveform | Completed |
+| Day 4 | `01_combinational/priority_encoder_8to3` | `priority_encoder_8to3.v` | 8-to-3 Priority Encoder with `valid` flag implemented via static `for` loop, walking-1 & conflict testbench & waveform | Completed |
 
 ## Repository Structure
 - `01_combinational/` — Basic combinational circuits, testbenches (`tb_*.v`), and simulation waveforms.
