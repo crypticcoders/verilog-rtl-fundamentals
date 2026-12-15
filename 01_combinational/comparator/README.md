@@ -1,2 +1,2 @@
-# Day 1: 4-Bit Comparator
+# Day 5: 4-Bit Comparator
 ![Waveform](waveform.png)
