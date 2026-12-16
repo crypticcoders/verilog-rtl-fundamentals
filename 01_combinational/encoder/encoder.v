@@ -1,6 +1,6 @@
 module encoder(input [7:0] in,
 output reg [2:0] y,
-output reg valid);
+output reg valid;
 integer i;
 
 always @(*) begin
